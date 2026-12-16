@@ -12,6 +12,9 @@
   --color-line: #e5e7eb;
   --color-surface: #f5f6f8;
 
+  --color-kraft: #e3c9a0;
+  --color-print-ink: #1c1a17;
+
   --radius-card: 0.75rem;
 }
 
@@ -19,4 +22,5 @@
   --font-heading: var(--font-oswald), "Arial Narrow", sans-serif;
   --font-sans: var(--font-jakarta), system-ui, sans-serif;
   --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+  --font-dot: var(--font-doto), ui-monospace, monospace;
 }

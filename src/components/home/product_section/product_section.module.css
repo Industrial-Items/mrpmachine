@@ -1,0 +1,29 @@
+@reference "../../../app/globals.css";
+
+.section {
+  @apply scroll-mt-24 bg-surface py-14 sm:py-16 lg:py-20;
+}
+
+.header {
+  @apply flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between;
+}
+
+.heading {
+  @apply flex flex-col gap-3;
+}
+
+.title {
+  @apply text-3xl font-bold sm:text-4xl;
+}
+
+.intro {
+  @apply max-w-md text-sm leading-relaxed text-ink-500 sm:text-base;
+}
+
+.grid {
+  @apply mt-10 grid gap-6 md:grid-cols-2;
+}
+
+.more {
+  @apply mt-10 flex justify-center lg:mt-12;
+}

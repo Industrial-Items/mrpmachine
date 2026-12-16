@@ -1,5 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Oswald, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import {
+  Oswald,
+  Plus_Jakarta_Sans,
+  JetBrains_Mono,
+  Doto,
+} from "next/font/google";
 import { siteConfig } from "@/config/site";
 import { Header } from "@/components/layout/Header/Header";
 import "./globals.css";
@@ -22,6 +27,12 @@ const jetbrains = JetBrains_Mono({
   display: "swap",
 });
 
+const doto = Doto({
+  subsets: ["latin"],
+  variable: "--font-doto",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
@@ -29,10 +40,32 @@ export const metadata: Metadata = {
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
+  applicationName: siteConfig.name,
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
     type: "website",
     siteName: siteConfig.name,
     url: siteConfig.url,
+    title: `${siteConfig.name} | ${siteConfig.tagline}`,
+    description: siteConfig.description,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${siteConfig.name} | ${siteConfig.tagline}`,
+    description: siteConfig.description,
   },
 };
 
@@ -46,7 +79,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${oswald.variable} ${jakarta.variable} ${jetbrains.variable}`}
+      className={`${oswald.variable} ${jakarta.variable} ${jetbrains.variable} ${doto.variable}`}
     >
       <body>
         <Header />

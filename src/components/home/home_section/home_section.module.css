@@ -1,11 +1,11 @@
 @reference "../../../app/globals.css";
 
 .section {
-  @apply bg-white py-12 sm:py-16 lg:py-20;
+  @apply bg-white pt-8 pb-12 sm:pt-10 sm:pb-16 lg:pt-12 lg:pb-20;
 }
 
 .grid {
-  @apply grid items-center gap-10 lg:grid-cols-2 lg:gap-16;
+  @apply grid items-start gap-10 lg:grid-cols-2 lg:gap-16;
 }
 
 /* left side */
@@ -35,9 +35,5 @@
 }
 
 .caption {
-  @apply flex items-center gap-2 px-4 py-3 text-sm font-medium text-ink-900;
-}
-
-.dot {
-  @apply size-2 shrink-0 rounded-full bg-brand-600;
+  @apply block border-t border-line;
 }

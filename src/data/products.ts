@@ -1,0 +1,85 @@
+import type { Product } from "@/types/product";
+
+export const products: Product[] = [
+  {
+    slug: "mrp-t400",
+    model: "MRP-T400",
+    name: "MRP-T400 Thermal Inkjet",
+    series: "TIJ-400 Series",
+    tag: "Carton & Foil",
+    description:
+      "Zero-maintenance cartridge thermal inkjet for crisp 600 DPI MRP, batch numbers, and GS1 barcodes on cartons and blister packs.",
+    image: "/images/products/MRP-T400.png",
+    imageAlt: "MRP-T400 thermal inkjet printer coding a carton pack",
+    specs: [
+      { value: "600 DPI", label: "Resolution" },
+      { value: "120 m/min", label: "Line Speed" },
+      { value: "12.7 mm", label: "Print Height" },
+    ],
+    technology: "Thermal Inkjet (TIJ)",
+    maxSpeed: "120 m/min",
+    resolution: "600 DPI",
+    substrates: "Cartons, paperboard, blister foil",
+  },
+  {
+    slug: "mrp-c850",
+    model: "MRP-C850",
+    name: "MRP-C850 Continuous Inkjet",
+    series: "CIJ-850 Series",
+    tag: "IP65 Washdown",
+    description:
+      "Non-contact high-speed continuous inkjet built for curved PET bottles, aluminum cans, cables, and extruded pipes.",
+    image: "/images/products/MRP-C850.png",
+    imageAlt: "MRP-C850 continuous inkjet printer with print head",
+    specs: [
+      { value: "180 m/min", label: "Line Speed" },
+      { value: "5 Lines", label: "Text Capacity" },
+      { value: "12 mm", label: "Throw Distance" },
+    ],
+    technology: "Continuous Inkjet (CIJ)",
+    maxSpeed: "180 m/min",
+    resolution: "5-Line Matrix",
+    substrates: "PET bottles, cans, glass, cables",
+  },
+  {
+    slug: "mrp-l200",
+    model: "MRP-L200",
+    name: "MRP-L200 Fiber Laser",
+    series: "Laser-200 Series",
+    tag: "Zero Consumables",
+    description:
+      "Permanent tamper-proof laser etching for automotive components, anodized metals, HDPE caps, and coated cartons.",
+    image: "/images/products/MRP-L200.png",
+    imageAlt: "MRP-L200 fiber laser marking machine",
+    specs: [
+      { value: "30 W / 50 W", label: "Laser Power" },
+      { value: "200 m/min", label: "Mark Speed" },
+      { value: "100,000 hr", label: "Source Life" },
+    ],
+    technology: "Fiber Laser",
+    maxSpeed: "200 m/min",
+    resolution: "Permanent Etch",
+    substrates: "HDPE caps, metal, coated boxes",
+  },
+  {
+    slug: "mrp-t55",
+    model: "MRP-T55",
+    name: "MRP-T55 Thermal Overprinter",
+    series: "TTO-55 Series",
+    tag: "Flexible Film",
+    description:
+      "Ribbon-saving thermal transfer overprinter engineered for vertical form-fill-seal pouches, snack wrappers, and labels.",
+    image: "/images/products/MRP-T55.png",
+    imageAlt: "MRP-T55 thermal transfer overprinter",
+    specs: [
+      { value: "300 DPI", label: "Resolution" },
+      { value: "90 m/min", label: "Film Speed" },
+      { value: "53 mm", label: "Print Width" },
+    ],
+    note: "1,200 m Ribbon",
+    technology: "Thermal Transfer (TTO)",
+    maxSpeed: "90 m/min",
+    resolution: "300 DPI",
+    substrates: "Flexible pouches, VFFS film, labels",
+  },
+];

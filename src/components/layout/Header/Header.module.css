@@ -52,7 +52,7 @@
 }
 
 .menuButton {
-  @apply inline-flex size-10 items-center justify-center rounded-md text-ink-900 hover:bg-surface md:hidden;
+  @apply inline-flex size-11 items-center justify-center rounded-md text-ink-900 hover:bg-surface md:hidden;
 }
 
 /* mobile menu */

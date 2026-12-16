@@ -1,0 +1,84 @@
+@reference "../../../app/globals.css";
+
+/* brown carton surface */
+.carton {
+  @apply relative overflow-hidden bg-kraft px-4 py-4 sm:px-6 sm:py-5;
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgb(0 0 0 / 0.03) 0 2px,
+    transparent 2px 6px
+  );
+}
+
+.printArea {
+  @apply relative inline-block;
+}
+
+/* inkjet code */
+.code {
+  @apply flex flex-col gap-1 font-dot text-lg leading-tight font-bold tracking-wider text-print-ink sm:text-2xl;
+  text-shadow: 0 0 0.6px currentColor;
+  opacity: 0.9;
+  animation: print-code 6s infinite;
+}
+
+/* whitespace-pre keeps the colons lined up */
+.line {
+  @apply block whitespace-pre;
+}
+
+/* orange print head moving across */
+.printHead {
+  @apply absolute -inset-y-1 left-0 w-1 rounded-full bg-brand-600;
+  box-shadow: 0 0 8px var(--color-brand-500);
+  animation: move-head 6s infinite;
+}
+
+@keyframes print-code {
+  0% {
+    clip-path: inset(0 100% 0 0);
+    opacity: 0.9;
+    animation-timing-function: steps(24, end);
+  }
+  35% {
+    clip-path: inset(0 0 0 0);
+    opacity: 0.9;
+  }
+  85% {
+    clip-path: inset(0 0 0 0);
+    opacity: 0.9;
+    animation-timing-function: ease-out;
+  }
+  100% {
+    clip-path: inset(0 0 0 0);
+    opacity: 0;
+  }
+}
+
+@keyframes move-head {
+  0% {
+    left: 0%;
+    opacity: 1;
+    animation-timing-function: steps(24, end);
+  }
+  35% {
+    left: 100%;
+    opacity: 1;
+  }
+  45%,
+  100% {
+    left: 100%;
+    opacity: 0;
+  }
+}
+
+/* visitors who turn off animations get the plain printed code */
+@media (prefers-reduced-motion: reduce) {
+  .code {
+    animation: none;
+  }
+
+  .printHead {
+    display: none;
+  }
+}

@@ -1,5 +1,7 @@
 import { ButtonLink } from "@/components/ui/ButtonLink/ButtonLink";
 import { SectionLabel } from "@/components/ui/SectionLabel/SectionLabel";
+import { HomeVideo } from "./home_video";
+import { MrpPrint } from "./mrp_print";
 import styles from "./home_section.module.css";
 
 export function HomeSection() {
@@ -29,20 +31,14 @@ export function HomeSection() {
         </div>
 
         <figure className={styles.videoCard}>
-          <video
-            className={styles.video}
+          <HomeVideo
             src="/videos/videojet printer.mp4"
-            controls
-            playsInline
-            preload="metadata"
-            aria-label="MRP coding printer printing on a running packaging line"
-          >
-            Your browser does not support the video tag.
-          </video>
+            label="MRP coding printer printing on a running packaging line"
+            className={styles.video}
+          />
 
           <figcaption className={styles.caption}>
-            <span className={styles.dot} aria-hidden="true" />
-            Your Production Matters
+            <MrpPrint />
           </figcaption>
         </figure>
       </div>
