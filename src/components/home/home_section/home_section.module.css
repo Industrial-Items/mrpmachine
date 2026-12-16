@@ -1,0 +1,43 @@
+@reference "../../../app/globals.css";
+
+.section {
+  @apply bg-white py-12 sm:py-16 lg:py-20;
+}
+
+.grid {
+  @apply grid items-center gap-10 lg:grid-cols-2 lg:gap-16;
+}
+
+/* left side */
+.content {
+  @apply flex flex-col gap-5;
+}
+
+.title {
+  @apply text-4xl leading-[1.1] font-bold sm:text-5xl xl:text-6xl;
+}
+
+.text {
+  @apply max-w-xl text-base leading-relaxed text-ink-500 lg:text-lg;
+}
+
+.actions {
+  @apply pt-2;
+}
+
+/* right side */
+.videoCard {
+  @apply overflow-hidden rounded-card border border-line bg-white shadow-sm;
+}
+
+.video {
+  @apply block aspect-video w-full bg-ink-900 object-cover;
+}
+
+.caption {
+  @apply flex items-center gap-2 px-4 py-3 text-sm font-medium text-ink-900;
+}
+
+.dot {
+  @apply size-2 shrink-0 rounded-full bg-brand-600;
+}

@@ -1,0 +1,21 @@
+@reference "../../../app/globals.css";
+
+.button {
+  @apply inline-flex items-center justify-center gap-2 rounded-full font-medium whitespace-nowrap transition-colors duration-200;
+}
+
+.primary {
+  @apply bg-brand-600 text-white hover:bg-brand-700;
+}
+
+.outline {
+  @apply border border-brand-500 text-ink-900 hover:bg-brand-50;
+}
+
+.sm {
+  @apply px-5 py-2 text-sm;
+}
+
+.md {
+  @apply px-6 py-3 text-sm;
+}

@@ -1,0 +1,77 @@
+@reference "../../../app/globals.css";
+
+.header {
+  @apply sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur;
+}
+
+.inner {
+  @apply flex h-20 items-center justify-between gap-6 lg:h-24;
+}
+
+.logo {
+  @apply flex shrink-0 items-center;
+}
+
+.logoImage {
+  @apply h-25 w-auto lg:h-40;
+}
+
+/* desktop links */
+.desktopNav {
+  @apply hidden md:block;
+}
+
+.navList {
+  @apply flex items-center gap-8;
+}
+
+.navLink {
+  @apply relative py-2 text-sm font-medium text-ink-700 transition-colors hover:text-brand-600;
+}
+
+.navLink::after {
+  content: "";
+  @apply absolute inset-x-0 -bottom-1 h-0.5 origin-left scale-x-0 bg-brand-600 transition-transform duration-200;
+}
+
+.navLink.active {
+  @apply text-ink-900;
+}
+
+.navLink.active::after {
+  @apply scale-x-100;
+}
+
+/* right side */
+.actions {
+  @apply flex items-center gap-2;
+}
+
+.quoteDesktop {
+  @apply hidden sm:block;
+}
+
+.menuButton {
+  @apply inline-flex size-10 items-center justify-center rounded-md text-ink-900 hover:bg-surface md:hidden;
+}
+
+/* mobile menu */
+.mobileMenu {
+  @apply border-t border-line bg-white md:hidden;
+}
+
+.mobileList {
+  @apply flex flex-col gap-1 pt-3;
+}
+
+.mobileLink {
+  @apply block rounded-md px-3 py-3 text-base font-medium text-ink-700 hover:bg-surface;
+}
+
+.mobileLink.mobileActive {
+  @apply bg-brand-50 text-brand-700;
+}
+
+.mobileQuote {
+  @apply pt-3 pb-5;
+}

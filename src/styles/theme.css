@@ -1,0 +1,22 @@
+@theme {
+  --color-brand-50: #fff4ed;
+  --color-brand-100: #ffe6d5;
+  --color-brand-500: #f26a1b;
+  --color-brand-600: #e85d04;
+  --color-brand-700: #c2410c;
+
+  --color-ink-900: #111318;
+  --color-ink-700: #374151;
+  --color-ink-500: #6b7280;
+
+  --color-line: #e5e7eb;
+  --color-surface: #f5f6f8;
+
+  --radius-card: 0.75rem;
+}
+
+@theme inline {
+  --font-heading: var(--font-oswald), "Arial Narrow", sans-serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
